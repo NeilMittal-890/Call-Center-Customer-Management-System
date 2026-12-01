@@ -1,49 +1,30 @@
-# Call Center Customer Management System
 
-## About the Project
+# Call Centre Customer Management System
 
-A console-based Call Center Customer Management System developed in C using Data Structures and Algorithms (DSA). It manages customer calls and assigns available agents efficiently.
+**Developed by: Neilmani Mittal**
+
+A simple C-based project that manages customer queries using Data Structures and Algorithms (DSA).
 
 ## Features
+- Customer registration with name, phone number, and query.
+- Automatic classification of queries into Priority and Normal categories.
+- Separate management of priority and normal customers.
+- Employee login system.
+- Assignment of customers to available employees.
+- Customer query status tracking.
+- Employees can view and resolve their assigned queries.
 
-- Register Normal, Priority and VIP Calls.
-- Manage calls using Queue and Deque.
-- Handle priority calls before normal calls.
-- Cancel the last priority call.
-- Assign agents using Circular Queue.
-- Display pending calls and call statistics.
-
-## Data Structures Used
-
-- **Queue:** Manages normal customer calls using FIFO.
-- **Deque:** Manages VIP and priority calls from both ends.
-- **Circular Queue:** Handles agent rotation and assignment.
-- **Structure:** Stores customer details such as ID, name, phone number and issue.
+## DSA Concepts Used
+- **Queue:** Manages normal customer queries using FIFO.
+- **Deque:** Manages priority queries and allows insertion at both ends.
+- **Circular Queue:** Manages employee availability and distributes work fairly.
 
 ## Technologies Used
-
 - C Programming Language
-- Standard C Library
-- Visual Studio Code
-- GCC Compiler
+- Data Structures and Algorithms
 
-## Learning Outcomes
+## Project Objective
+To develop a basic call centre management system that organizes customer queries, prioritizes urgent requests, and distributes work among employees efficiently.
 
-- Practical implementation of Queue, Deque and Circular Queue.
-- Understanding FIFO principles.
-- Using structures in C.
-- Applying DSA concepts to a real-world problem.
-
-## Future Improvements
-
-- Add file handling to store customer records.
-- Maintain call history.
-- Add a graphical user interface.
-
-## Author
-
-**Neilmani Mittal**
-
-B.Tech – Artificial Intelligence and Data Science
-
-**Project Type:** Academic DSA Project – C Programming
+## Note
+This project uses predefined keywords for priority classification. Customer and employee records are stored temporarily in memory.
